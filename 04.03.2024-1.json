@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Lane",
+    "age": 28,
+    "address": {
+        "street": "Whitney Dale",
+        "city": "North Sarahburgh",
+        "state": "Minnesota",
+        "zip": "46542"
+    },
+    "contact": {
+        "phone": "3925864674",
+        "servicePhone": "800912786"
+    },
+    "birthday": "1997-01-06",
+    "ip": "121.89.118.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves store nothing building. Father action usually strong especially relate.",
+        "bio": "Serve education in. Others along half low.\nGeneration bit hit pattern to than. Despite but teacher early take suffer finally for. Firm player environmental."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
