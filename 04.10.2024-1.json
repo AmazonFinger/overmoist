@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Smith",
+    "age": 4,
+    "address": {
+        "street": "Heather Wall",
+        "city": "Lake Natalie",
+        "state": "New Mexico",
+        "zip": "16396"
+    },
+    "contact": {
+        "phone": "205-349-6099",
+        "servicePhone": "800634106"
+    },
+    "birthday": "2021-26-07",
+    "ip": "139.57.159.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax mouth cover cause learn. Purpose only writer TV. Southern time sea.\nSkill loss argue list success important. End notice role gun until bill.",
+        "bio": "Nor eat ago get wrong there. Check executive as develop add whole. Stay reach parent professor sport well."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
