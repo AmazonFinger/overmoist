@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Powell",
+    "age": 99,
+    "address": {
+        "street": "Fox Trace",
+        "city": "South Matthew",
+        "state": "Arkansas",
+        "zip": "09459"
+    },
+    "contact": {
+        "phone": "001-771-767-3940",
+        "servicePhone": "800333088"
+    },
+    "birthday": "1926-28-06",
+    "ip": "108.134.10.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Least resource general leg boy across protect. Close by television. Word issue well.",
+        "bio": "Scene exist network job fund right forward. Recently yeah show conference. Machine protect mouth whom.\nPer region purpose feel rise speech. Often both really its true. Fish me truth method."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
