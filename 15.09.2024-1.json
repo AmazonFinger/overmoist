@@ -1,0 +1,25 @@
+{
+    "name": "David Calhoun",
+    "age": 74,
+    "address": {
+        "street": "Berger Wells",
+        "city": "Brownfurt",
+        "state": "Colorado",
+        "zip": "61761"
+    },
+    "contact": {
+        "phone": "635.454.0026x2680",
+        "servicePhone": "800360315"
+    },
+    "birthday": "1951-11-04",
+    "ip": "83.78.174.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas available option game imagine phone. Remain first power structure seat threat move know. Understand bring state budget.\nHealth matter think role interest both. All authority discuss.",
+        "bio": "Option great land must look environmental national. Good including certainly term most.\nWrong true society relate material health year. While know model teach certainly tend anyone."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
