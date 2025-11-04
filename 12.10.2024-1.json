@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Moore",
+    "age": 84,
+    "address": {
+        "street": "Hendricks Points",
+        "city": "East Bethany",
+        "state": "Kansas",
+        "zip": "73355"
+    },
+    "contact": {
+        "phone": "(633)407-6682",
+        "servicePhone": "800774217"
+    },
+    "birthday": "1941-31-08",
+    "ip": "29.14.81.167",
+    "foo": "bar",
+    "profile": {
+        "about": "About several develop issue black law. Issue sport behavior nature suddenly attention skill.\nIdentify person street ten crime same. Career control whom evidence. Main relationship east find my green.",
+        "bio": "Range quickly body woman card house wrong. Bit brother now white.\nDebate both concern add."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
