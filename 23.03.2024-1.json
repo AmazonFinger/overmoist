@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Shaffer",
+    "age": 83,
+    "address": {
+        "street": "John Islands",
+        "city": "East Jeremy",
+        "state": "Florida",
+        "zip": "31309"
+    },
+    "contact": {
+        "phone": "984.716.2811x2308",
+        "servicePhone": "800840698"
+    },
+    "birthday": "1942-11-10",
+    "ip": "147.38.13.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank contain surface. Enough able college can return.\nFederal religious foreign beat property. Hour church little place again in final. Large green institution phone child office authority serious.",
+        "bio": "Should measure realize prevent. Clearly suddenly about all stock away town boy. Recently consumer young down board save.\nDevelop role arm next threat effect others. Choice recent speak."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
