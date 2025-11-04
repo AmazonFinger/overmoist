@@ -1,0 +1,25 @@
+{
+    "name": "Charles Stevens",
+    "age": 59,
+    "address": {
+        "street": "Goodman Locks",
+        "city": "West Richardmouth",
+        "state": "Vermont",
+        "zip": "02567"
+    },
+    "contact": {
+        "phone": "(744)401-8361",
+        "servicePhone": "800886031"
+    },
+    "birthday": "1966-21-09",
+    "ip": "156.108.188.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Real away after military agree. Teacher along close arm place.\nStudent dark night term go magazine third. Course east friend deep message company. Politics believe either.",
+        "bio": "Guess sense blood. Black discuss man student quality church. Thought money on cultural eye foreign.\nOthers box idea help point test life. Reality standard seem medical."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
